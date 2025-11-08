@@ -1,0 +1,217 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  height: auto;
+  overflow-y: auto;
+  font-family: 'Poppins', sans-serif;
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.App {
+  min-height: 100vh;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.App-header {
+  width: 100%;
+  padding: 1rem 0;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* -------------------------------
+   Nipun AI Home + Feature Section
+----------------------------------*/
+
+.home-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #1e1e1e;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: transparent;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-button {
+  background-color: #407bbf;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.nav-button:hover {
+  background-color: #2f5e8f;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.animated-text-container {
+  height: 40px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.animated-text {
+  display: inline-block;
+  font-size: 1.2rem;
+  font-weight: 500;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.hero p {
+  color: #d1d1d1;
+  margin-bottom: 30px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.button-group button {
+  background-color: #407bbf;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.button-group button:hover {
+  background-color: #2f5e8f;
+  transform: scale(1.05);
+}
+
+.footer-message {
+  font-size: 0.9rem;
+  color: #aaaaaa;
+}
+
+/* ========== FEATURE SECTION ========== */
+.feature-section {
+  margin-top: 80px;
+  text-align: center;
+  padding: 40px 20px;
+  background: #252525;
+  border-top: 1px solid #333;
+}
+
+.feature-heading {
+  font-size: 2rem;
+  color: #ffffff;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.feature-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.feature-card {
+  background: #2c2c2c;
+  border: 1px solid #333;
+  border-radius: 12px;
+  width: 280px;
+  padding: 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.35);
+}
+
+.feature-card h3 {
+  font-size: 1.2rem;
+  color: #4fa8ff;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  color: #cccccc;
+  line-height: 1.5;
+}

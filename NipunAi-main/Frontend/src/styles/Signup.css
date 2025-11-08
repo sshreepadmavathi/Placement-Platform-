@@ -1,0 +1,198 @@
+/* ---- Global Container ---- */
+.split-auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #558095, #465a68);
+}
+
+/* ---- Outer Box ---- */
+.auth-box {
+  display: flex;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  width: 1100px; /* 🟢 increased width for a larger login box */
+  max-width: 95%;
+  height: 600px; /* 🟢 increased height */
+  transition: all 0.3s ease;
+}
+
+/* ---- Left Image Section ---- */
+.auth-left {
+  flex: 1.2; /* 🟢 slightly more width for image side */
+  background-color: #f0f3fa;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-illustration {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-text {
+  position: absolute;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  bottom: 30px;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* ---- Right Form Section ---- */
+.auth-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+}
+
+.auth-card {
+  background: white;
+  padding: 3.5rem 4rem; /* 🟢 larger padding */
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  width: 500px; /* 🟢 increased form width */
+  max-width: 90%;
+  text-align: center;
+}
+
+.auth-title {
+  font-size: 2rem; /* 🟢 larger heading */
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.auth-subtitle {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  font-weight: 600;
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.password-group {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 38px;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.btn.primary-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #4a90e2;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.btn.primary-btn:hover {
+  background-color: #3b7fc9;
+}
+
+.btn.primary-btn:disabled {
+  background-color: #9abce7;
+  cursor: not-allowed;
+}
+
+.auth-message {
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.auth-message.success {
+  color: #28a745;
+}
+
+.auth-message.error {
+  color: #dc3545;
+}
+
+.auth-footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.auth-link {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 900px) {
+  .auth-box {
+    flex-direction: column;
+    height: auto;
+    width: 90%;
+  }
+
+  .auth-left {
+    height: 250px;
+  }
+
+  .auth-right {
+    padding: 30px 20px;
+  }
+
+  .auth-card {
+    width: 100%;
+    padding: 2.5rem;
+  }
+}
+.fade-in {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

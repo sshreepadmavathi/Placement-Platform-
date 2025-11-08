@@ -1,0 +1,240 @@
+/* -------------------------------------------------------------------------- */
+/* 🎥 FUTURISTIC AI MOCK INTERVIEW DASHBOARD                                  */
+/* -------------------------------------------------------------------------- */
+
+/* ---- ROOT ---- */
+.luxury-dark {
+  background: radial-gradient(circle at 30% 20%, #0e1426 0%, #070a12 80%);
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Manrope', 'Inter', sans-serif;
+  color: #e3e7ee;
+}
+
+/* ---- HEADER ---- */
+.luxury-header {
+  height: 52px;
+  width: 1006px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 0 30px rgba(106, 92, 255, 0.15);
+}
+
+.luxury-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  background: linear-gradient(90deg, #6a5cff, #00e0ff);
+  -webkit-background-clip: text;
+  color: transparent;
+  letter-spacing: 0.5px;
+}
+
+.luxury-btn.danger {
+  background: linear-gradient(90deg, #ff3b3b, #ff7575);
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(255, 75, 75, 0.4);
+  transition: all 0.25s ease;
+}
+
+.luxury-btn.danger:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 80, 80, 0.6);
+}
+
+/* ---- MAIN LAYOUT ---- */
+.interview-content {
+  display: grid;
+  grid-template-columns: 280px 446px 280px;
+  gap: 20px;
+  width: 1006px;
+  height: 598px;
+  margin-top: 20px;
+}
+
+/* ---- LEFT: QUESTION PANEL ---- */
+.left-column {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  padding: 16px;
+  backdrop-filter: blur(25px);
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 0 20px rgba(106, 92, 255, 0.08);
+}
+
+.left-column::before {
+  content: "";
+  position: absolute;
+  top: -2px; left: -2px; right: -2px; bottom: -2px;
+  border-radius: 20px;
+  border: 1px solid rgba(106, 92, 255, 0.3);
+  pointer-events: none;
+}
+
+/* Animated AI orb */
+.ai-orb {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  background: radial-gradient(circle at 30% 30%, #6a5cff, #00e0ff);
+  box-shadow: 0 0 30px rgba(106, 92, 255, 0.6);
+  animation: pulseOrb 3s ease-in-out infinite;
+}
+
+@keyframes pulseOrb {
+  0%,100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.1); opacity: 1; }
+}
+
+/* ---- CENTER: CAMERA PANEL ---- */
+.right-column,
+.left-column,
+.center-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.center-column {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 12px;
+  position: relative;
+  box-shadow: 0 0 30px rgba(0, 224, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.camera-frame {
+  width: 100%;
+  height: 360px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid rgba(106, 92, 255, 0.4);
+  box-shadow: 0 0 40px rgba(0, 224, 255, 0.25);
+}
+
+.live-transcript {
+  margin-top: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 10px;
+  font-size: 13px;
+  color: #d1d6e0;
+  text-align: center;
+  backdrop-filter: blur(15px);
+}
+
+/* ---- RIGHT: EVALUATION PANEL ---- */
+.right-column {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  padding: 16px;
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.score-meter {
+  width: 100%;
+  height: 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #6a5cff, #00e0ff);
+  transition: width 0.6s ease;
+}
+
+/* ---- ANALYSIS POPUP ---- */
+.analysis-popup-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(10px) brightness(0.4);
+  z-index: 999;
+}
+
+.analysis-popup-card {
+  width: 560px;
+  border-radius: 20px;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(106, 92, 255, 0.3);
+  box-shadow: 0 0 40px rgba(106, 92, 255, 0.4);
+  backdrop-filter: blur(25px);
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- ANALYZING STATE ---- */
+.analyzing-state {
+  text-align: center;
+}
+
+.spinner-main {
+  width: 70px;
+  height: 70px;
+  border: 4px solid transparent;
+  border-top-color: #6a5cff;
+  border-right-color: #00e0ff;
+  border-radius: 50%;
+  margin: 20px auto;
+  animation: spin 1.2s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+.gradient-button {
+  margin-top: 16px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #6a5cff, #00e0ff);
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(106, 92, 255, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.gradient-button:hover {
+  transform: scale(1.05);
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 1100px) {
+  .interview-content {
+    grid-template-columns: 1fr;
+    width: 95%;
+    height: auto;
+  }
+}
